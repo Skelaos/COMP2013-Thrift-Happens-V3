@@ -1,4 +1,4 @@
-import type { FormComponentProps } from "./ThriftHappensApp";
+import type { FormComponentProps } from "../types/authTypes";
 import type { Fit, ClothingCategory, ClothingSize } from "../data/data";
 const fits: Fit[] = ["men", "women", "kids"];
 const categories: ClothingCategory[] = [
@@ -86,6 +86,7 @@ export default function FormComponent({
           onChange={handleOnChange}
           required
         ></textarea>
+        <br />
         <label htmlFor="size">Size: </label>
         <select
           name="size"
